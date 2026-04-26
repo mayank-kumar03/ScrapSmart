@@ -55,9 +55,40 @@ Frontend will be accessible via the link provided in the terminal (usually `http
 ### 3. Start AI Services
 *Ensure the Python/AI microservices (not included in this repo structure) are running on ports 8000 and 5000.*
 
+
+## 🗂️ Branching Information
+
+This project uses a multi-branch structure to separate concerns and services:
+
+- **mainserver**:  
+  Contains the main Node.js/Express backend (API Gateway) code.
+
+- **recommendation_service**:  
+  Contains the Python-based AI microservice for generating creative reuse and recycling recommendations.
+
+- **classification_service**:  
+  Contains the Python-based AI microservice for classifying waste types from images.
+
+> **Note:**  
+> The AI service branches (`recommendation_service` and `classification_service`) may be in separate repositories or branches, depending on deployment.  
+> If you need access to these, please contact the maintainers or check the repository branch list.
+
+---
+
+## 🧠 Services Code Overview
+
+- The **mainserver** branch holds the backend API Gateway, which handles requests from the frontend and communicates with the AI services.
+- The **recommendation_service** and **classification_service** branches contain the respective Python microservices.  
+  These services are expected to run independently (typically on ports 5000 and 8000) and are integrated into the system via environment variables.
+
+---
+
 ## 🤝 Contribution
 1.  Fork the repository.
 2.  Create your feature branch (`git checkout -b feature/AmazingFeature`).
 3.  Commit your changes (`git commit -m 'Add some AmazingFeature'`).
 4.  Push to the branch (`git push origin feature/AmazingFeature`).
 5.  Open a Pull Request.
+
+
+
